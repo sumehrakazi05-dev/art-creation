@@ -89,7 +89,7 @@ export default function TamperDetection() {
         </p>
       </div>
 
-      <div style={{ display: 'grid', gap: '2rem', gridTemplateColumns: '1fr 1fr' }}>
+      <div style={{ display: 'grid', gap: '1.5rem', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))' }}>
         
         {/* Left: Upload Image */}
         <div>

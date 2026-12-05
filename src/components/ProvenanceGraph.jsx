@@ -108,7 +108,7 @@ export default function ProvenanceGraph({ graphData }) {
                 )}
 
                 {/* Hashes */}
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', fontSize: '0.75rem', fontFamily: 'monospace' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem', fontSize: '0.75rem', fontFamily: 'monospace' }}>
                   <div style={{ padding: '0.5rem', background: 'rgba(0,242,254,0.03)', border: '1px solid rgba(0,242,254,0.1)' }}>
                     <div style={{ color: 'var(--text-muted)', marginBottom: '0.25rem' }}>ASSET SHA-256 (STATE)</div>
                     <div style={{ color: '#00f2fe', wordBreak: 'break-all' }}>{node.assetHash || 'Pending...'}</div>

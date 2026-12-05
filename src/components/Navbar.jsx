@@ -3,8 +3,8 @@ import { ShieldCheck, Palette, Sparkles, GitFork, Search, Eye, Network, Plus } f
 
 export default function Navbar({ currentNetwork, setNetwork, activeView, setActiveView, onPostArtwork }) {
   return (
-    <header className="glass-panel" style={{ borderRadius: 0, borderTop: 'none', borderLeft: 'none', borderRight: 'none', padding: '1rem 2rem', position: 'sticky', top: 0, zIndex: 100 }}>
-      <div style={{ maxWidth: '1280px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
+    <header className="glass-panel app-header" style={{ borderRadius: 0, borderTop: 'none', borderLeft: 'none', borderRight: 'none', padding: '1rem 2rem', position: 'sticky', top: 0, zIndex: 100 }}>
+      <div style={{ maxWidth: '1280px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
         
         {/* Brand Logo */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', cursor: 'pointer' }} onClick={() => setActiveView('studio')}>
@@ -32,7 +32,7 @@ export default function Navbar({ currentNetwork, setNetwork, activeView, setActi
         </div>
 
         {/* View Navigation Tabs */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(0,0,0,0.4)', padding: '0.35rem', borderRadius: 'var(--radius-full)', border: '1px solid rgba(255,255,255,0.08)' }}>
+        <div className="nav-tabs-bar" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(0,0,0,0.4)', padding: '0.35rem', borderRadius: 'var(--radius-full)', border: '1px solid rgba(255,255,255,0.08)', maxWidth: '100%' }}>
           
           <button
             type="button"
@@ -137,8 +137,8 @@ export default function Navbar({ currentNetwork, setNetwork, activeView, setActi
         </div>
 
         {/* Network & Web3 Selector */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', background: 'rgba(0,0,0,0.4)', padding: '0.4rem 0.8rem', borderRadius: 'var(--radius-full)', border: '1px solid rgba(255,255,255,0.08)' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', maxWidth: '100%' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', background: 'rgba(0,0,0,0.4)', padding: '0.4rem 0.8rem', borderRadius: 'var(--radius-full)', border: '1px solid rgba(255,255,255,0.08)', maxWidth: '100%' }}>
             <Network size={15} color="var(--accent-cyan)" />
             <select
               value={currentNetwork}

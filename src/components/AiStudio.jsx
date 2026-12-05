@@ -387,7 +387,7 @@ export default function AiStudio({ onArtCreated, currentNetwork }) {
         </div>
 
         {/* AI Model Selector Engine */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(0,0,0,0.5)', padding: '0.35rem 0.6rem', borderRadius: 'var(--radius-full)', border: '1px solid rgba(255,255,255,0.1)' }}>
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', background: 'rgba(0,0,0,0.5)', padding: '0.35rem 0.6rem', borderRadius: 'var(--radius-md)', border: '1px solid rgba(255,255,255,0.1)', maxWidth: '100%' }}>
           <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600 }}>Model Engine:</span>
           <button
             type="button"
@@ -424,7 +424,7 @@ export default function AiStudio({ onArtCreated, currentNetwork }) {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '1.5rem' }}>
         
         {/* LEFT COLUMN: CONTROLS & PROMPT ENGINE */}
         <div>

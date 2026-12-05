@@ -102,7 +102,7 @@ export default function BlockchainCertificate({ record, onClose, imagePreview })
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem', marginBottom: '3rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '2rem', marginBottom: '2.5rem' }}>
             
             {/* Left Column: Image & Visuals */}
             <div>
