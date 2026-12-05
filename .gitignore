@@ -1,0 +1,23 @@
+# Dependencies & Build
+node_modules/
+dist/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Runtime Uploads & Temp Files
+uploads/
+*.tmp
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Unrelated / Scratch Artifacts
+calmmind-app/
+test_elephant.jpg
